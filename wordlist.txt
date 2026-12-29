@@ -1,0 +1,9 @@
+robots.txt
+admin
+login
+dashboard
+backup
+config
+api
+test
+sitemap.xml
